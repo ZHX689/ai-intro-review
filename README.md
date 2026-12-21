@@ -61,6 +61,8 @@ python -m http.server 8000 --directory site
 
 题库范围严格依据《人工智能导论_作业题库总览.md》：综合作业 1、2 已剔除；第一章不在总览六份清单中，未混入本册。题号保留平台原题号，题号形式为“部分-原题号”（例如 2-1 表示第二部分第 1 题）。
 
+> 说明：上面的 docs/ 链接使用中文文件名；GitHub Pages 的站内下载副本（site/downloads/）使用英文文件名（如 ai-intro-bank-full.pdf、part1-online-class.pdf），以兼容部署归档。两处文件内容一致，均为 DOCX / PDF / XLSX。
+
 ## 项目结构
 
 ```text
