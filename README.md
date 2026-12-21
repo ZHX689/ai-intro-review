@@ -81,7 +81,7 @@ ai-intro-review/
 
 题库数据已经内嵌在 `site/index.html` 中，页面为自包含单文件。修改网页时可直接编辑该文件并提交，GitHub Actions 会自动部署 `site/` 目录。
 
-本地构建脚本与结构化数据保存在工作区的构建目录中，仓库发布内容保持与 `military-theory-review` 相同的文档/站点/截图结构。
+本地构建脚本与结构化数据保留在工作区中，不随发布树上传；仓库发布内容保持与 `military-theory-review` 相同的文档/站点/截图结构。
 
 ## 资料与使用范围
 
